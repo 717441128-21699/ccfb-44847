@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>腊月年画坊</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+  <header id="header"></header>
+  <nav id="tabs">
+    <button data-tab="orders" class="tab">订单</button>
+    <button data-tab="bench" class="tab active">印案</button>
+    <button data-tab="rack" class="tab">晾纸架</button>
+    <button data-tab="ledger" class="tab">账房</button>
+  </nav>
+  <main>
+    <section id="page-orders" class="page"></section>
+    <section id="page-bench" class="page active">
+      <div id="phaser-container"></div>
+      <div id="bench-controls"></div>
+    </section>
+    <section id="page-rack" class="page"></section>
+    <section id="page-ledger" class="page"></section>
+  </main>
+  <div id="toast"></div>
+  <div id="gameover" class="hidden"></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
